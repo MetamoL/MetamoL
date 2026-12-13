@@ -9,8 +9,7 @@
 
 ### 公開しているもの
 
-- **[skills](https://github.com/MetamoL/skills)**：普段の作業で実際に使っている AI エージェント用のスキル集（Claude Code・Codex など）
-- **[video2md](https://github.com/MetamoL/video2md)**：YouTube 動画の音声と画面を、AI が読める Markdown にするツール。投稿者の字幕があれば照合もする
+- **[skills](https://github.com/MetamoL/skills)**：普段の作業で実際に使っている AI エージェント用のスキル集（Google Antigravity・Claude Code・Codex など）
 
 ### リンク
 
